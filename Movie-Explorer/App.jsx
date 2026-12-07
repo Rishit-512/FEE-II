@@ -79,7 +79,6 @@ export default function App() {
   const [title, setTitle] = useState("");
   const [debouncedTitle, setDebouncedTitle] = useState("");
 
-  // Pagination & infinite scroll state
   const [page, setPage] = useState(1);
   const [totalPages, setTotalPages] = useState(1);
   const [loading, setLoading] = useState(true);
