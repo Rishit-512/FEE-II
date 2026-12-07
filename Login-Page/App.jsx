@@ -87,7 +87,6 @@ export default function App() {
     try {
       localStorage.setItem('app_registered_users', JSON.stringify(registeredUsers));
     } catch {
-      // Ignore storage errors
     }
   }, [registeredUsers]);
 
@@ -99,7 +98,6 @@ export default function App() {
         localStorage.removeItem('app_active_session');
       }
     } catch {
-      // Ignore storage errors
     }
   }, [currentUser]);
 
@@ -340,7 +338,7 @@ export default function App() {
 
   return (
     <div style={styles.root}>
-      {/* Background Image Layer */}
+      {}
       <div
         style={{
           ...styles.bgLayer,
@@ -350,7 +348,7 @@ export default function App() {
         }}
       />
 
-      {/* Brightness / Dim Overlay Layer */}
+      {}
       <div
         style={{
           ...styles.dimOverlay,
@@ -358,7 +356,7 @@ export default function App() {
         }}
       />
 
-      {/* Top-Left Notification Toast */}
+      {}
       <div
         style={{
           ...styles.notification,
@@ -374,7 +372,7 @@ export default function App() {
         {notification.message}
       </div>
 
-      {/* WhatsApp-Style Full-Screen Profile Photo Viewer */}
+      {}
       {isLoggedIn && activeAvatar && showFullPhoto && (
         <div
           style={styles.lightboxOverlay}
@@ -409,7 +407,7 @@ export default function App() {
         </div>
       )}
 
-      {/* CENTER STAGE: Live Digital Clock (with Seconds) & Greeting */}
+      {}
       {(!showAuthModal || isLoggedIn) && (
         <div style={styles.centerClockBox}>
           <div style={styles.clockTime}>{formattedTime}</div>
@@ -424,7 +422,7 @@ export default function App() {
         </div>
       )}
 
-      {/* 1. LOGIN / REGISTER MODAL */}
+      {}
       {!isLoggedIn && showAuthModal && (
         <div style={styles.card}>
           <div style={styles.cardTopBar}>
@@ -542,7 +540,7 @@ export default function App() {
         </div>
       )}
 
-      {/* 2. TOP-RIGHT PROFILE ICON & SETTINGS DROPDOWN */}
+      {}
       <div style={styles.topRightWrapper}>
         <button
           type="button"
@@ -770,7 +768,7 @@ export default function App() {
         )}
       </div>
 
-      {/* 3. BOTTOM-LEFT WIDGET: Daily To-Do List */}
+      {}
       <div style={styles.bottomLeftWidget}>
         {showTodo && (
           <div style={styles.widgetCard}>
@@ -839,7 +837,7 @@ export default function App() {
         </button>
       </div>
 
-      {/* 4. BOTTOM-CENTER DOCK: Quick Links (Opens in New Tab via window.open) */}
+      {}
       <div style={styles.bottomDock}>
         {QUICK_LINKS.map((link) => (
           <button
@@ -855,7 +853,7 @@ export default function App() {
         ))}
       </div>
 
-      {/* 5. BOTTOM-RIGHT WIDGET: 25-Min Focus Timer */}
+      {}
       <div style={styles.bottomRightWidget}>
         {showTimer && (
           <div style={styles.widgetCard}>
