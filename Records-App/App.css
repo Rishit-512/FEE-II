@@ -11,7 +11,6 @@
   color: #ffffff;
 }
 
-/* Navbar */
 .navbar {
   background-color: #0d6efd;
   height: 75px;
@@ -41,7 +40,6 @@
   background-color: #e9ecef;
 }
 
-/* Main Content */
 .content {
   display: flex;
   flex-direction: column;
@@ -75,7 +73,6 @@
   background-color: #0b5ed7;
 }
 
-/* Table Layout */
 .table-wrapper {
   width: 680px;
   max-width: 95%;
@@ -98,7 +95,6 @@
   margin-bottom: 12px;
 }
 
-/* Sortable Header */
 .sortable-header {
   display: inline-flex;
   align-items: center;
@@ -133,7 +129,6 @@
   gap: 12px;
 }
 
-/* Student Record Row + Pass/Fail Hover Glow & Scale */
 .table-row {
   background-color: #211f2d;
   border: 1.5px solid transparent;
@@ -149,19 +144,16 @@
   z-index: 1;
 }
 
-/* Pass (> 40): Green Glowing Boundary */
 .row-pass:hover {
   border-color: #2ecc71;
   box-shadow: 0 0 12px #2ecc71, 0 0 24px rgba(46, 204, 113, 0.55);
 }
 
-/* Fail (<= 40): Red Glowing Boundary */
 .row-fail:hover {
   border-color: #ff4d4d;
   box-shadow: 0 0 12px #ff4d4d, 0 0 24px rgba(255, 77, 77, 0.55);
 }
 
-/* Action Buttons */
 .action-buttons {
   display: flex;
   gap: 8px;
