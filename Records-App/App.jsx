@@ -8,7 +8,7 @@ function App() {
     { id: 309, section: "B", name: "Jaspreet", marks: 92 },
   ]);
 
-  const [sortOrder, setSortOrder] = useState("none"); // "none" | "asc" | "desc"
+  const [sortOrder, setSortOrder] = useState("none");
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editId, setEditId] = useState(null);
   const [formData, setFormData] = useState({
@@ -18,14 +18,12 @@ function App() {
     marks: "",
   });
 
-  // Cycle through sorting by ID: default -> ascending -> descending -> default
   const handleSortId = () => {
     if (sortOrder === "none") setSortOrder("asc");
     else if (sortOrder === "asc") setSortOrder("desc");
     else setSortOrder("none");
   };
 
-  // Compute sorted list by ID without mutating original state
   const displayedStudents = [...students].sort((a, b) => {
     if (sortOrder === "asc") return a.id - b.id;
     if (sortOrder === "desc") return b.id - a.id;
@@ -83,7 +81,7 @@ function App() {
 
   return (
     <div className="page-container">
-      {/* Top Blue Navbar */}
+      {}
       <nav className="navbar">
         <div className="logo">LOGO</div>
         <button className="logout-btn" onClick={() => alert("Logged out!")}>
@@ -91,7 +89,7 @@ function App() {
         </button>
       </nav>
 
-      {/* Main Content */}
+      {}
       <main className="content">
         <div className="header-row">
           <h2>Student Examinations Result</h2>
@@ -100,7 +98,7 @@ function App() {
           </button>
         </div>
 
-        {/* Table Header Card */}
+        {}
         <div className="table-wrapper">
           <div className="table-header">
             <span>Section</span>
@@ -119,7 +117,7 @@ function App() {
             <span>Actions</span>
           </div>
 
-          {/* Student Rows */}
+          {}
           <div className="table-body">
             {displayedStudents.map((student) => {
               const isPass = student.marks > 40;
@@ -153,7 +151,7 @@ function App() {
         </div>
       </main>
 
-      {/* Add / Edit Modal */}
+      {}
       {isModalOpen && (
         <div className="modal-overlay">
           <div className="modal">
