@@ -76,7 +76,6 @@ export default function App() {
 
   const [minRating, setMinRating] = useState(0);
 
-  // Instant input value + debounced search value (400ms)
   const [title, setTitle] = useState("");
   const [debouncedTitle, setDebouncedTitle] = useState("");
 
@@ -89,7 +88,6 @@ export default function App() {
 
   const loaderRef = useRef(null);
 
-  // 1. Debounce the search input by 400ms
   useEffect(() => {
     const timer = setTimeout(() => {
       setDebouncedTitle(title);
@@ -98,12 +96,10 @@ export default function App() {
     return () => clearTimeout(timer);
   }, [title]);
 
-  // 2. Reset page back to 1 whenever any filter or debounced search term changes
   useEffect(() => {
     setPage(1);
   }, [debouncedTitle, selectedGenre, releaseStatus, minRating]);
 
-  // 3. Fetch official TMDB movie genres once on load
   useEffect(() => {
     fetch(`https://api.themoviedb.org/3/genre/movie/list?api_key=${API_KEY}&language=en-US`)
       .then((res) => (res.ok ? res.json() : { genres: [] }))
@@ -111,7 +107,6 @@ export default function App() {
       .catch(() => setGenres([]));
   }, []);
 
-  // 4. Fetch movies for current page & filters
   useEffect(() => {
     let isCancelled = false;
 
@@ -237,8 +232,7 @@ export default function App() {
       isCancelled = true;
     };
   }, [debouncedTitle, selectedGenre, releaseStatus, minRating, page]);
-
-  // 5. IntersectionObserver for Infinite Scroll
+  
   useEffect(() => {
     const target = loaderRef.current;
     if (!target) return;
@@ -267,12 +261,12 @@ export default function App() {
 
   return (
     <div className="bgr hf p3">
-      {/* Header Row */}
+      {}
       <div
         className="fx jsb fwrap mb2"
         style={{ alignItems: "flex-start", gap: "1rem" }}
       >
-        {/* Left Side: Title + Genre & Release Filter Icons Directly Below */}
+        {}
         <div className="fy" style={{ gap: "0.55rem" }}>
           <h1
             className="fsl"
@@ -289,7 +283,7 @@ export default function App() {
             className="fx fwrap"
             style={{ alignItems: "center", gap: "0.5rem" }}
           >
-            {/* 1. Genre Filter Icon Button */}
+            {}
             <button
               type="button"
               onClick={() => {
@@ -330,7 +324,7 @@ export default function App() {
               </button>
             )}
 
-            {/* 2. Release Status Icon Button (All / Released / Upcoming) */}
+            {}
             <div className="release-dropdown-wrap">
               <button
                 type="button"
@@ -387,7 +381,7 @@ export default function App() {
           </div>
         </div>
 
-        {/* Right Side: Search Bar + Star Rating Slider Below It */}
+        {}
         <div className="right-controls">
           <input
             type="text"
@@ -418,7 +412,7 @@ export default function App() {
         </div>
       </div>
 
-      {/* Collapsible Genre Pills Bar */}
+      {}
       {showGenres && genres.length > 0 && (
         <div className="genre-bar mb3">
           <button
@@ -505,7 +499,7 @@ export default function App() {
             ))}
           </div>
 
-          {/* Infinite Scroll Sentinel */}
+          {}
           <div
             ref={loaderRef}
             style={{
