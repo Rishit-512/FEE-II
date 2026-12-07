@@ -626,7 +626,6 @@ textarea {
   }
 }
 
-/* === Spotlight Movie Cards with Golden Glow & Card-Only Blur === */
 .search-bar {
   background-color: #131720;
   color: #f4f4f5;
@@ -675,14 +674,12 @@ textarea {
   cursor: pointer;
 }
 
-/* Blur and shrink ONLY the cards that are NOT being hovered */
 .movie-grid:has(.movie-card:hover) .movie-card:not(:hover) {
   opacity: 0.75;
   filter: blur(4px) brightness(0.6);
   transform: scale(0.96);
 }
 
-/* Enlarge ONLY the hovered card with a medium golden glowing border */
 .movie-grid .movie-card:hover {
   opacity: 1;
   filter: none;
@@ -767,7 +764,6 @@ textarea {
   margin-top: 0.35rem;
 }
 
-/* === Genre Filter Icon & Pill Bar === */
 .genre-icon-btn {
   display: inline-flex;
   align-items: center;
@@ -851,7 +847,6 @@ textarea {
   box-shadow: 0 0 12px rgba(250, 204, 21, 0.4);
 }
 
-/* === Release Status 3-Option Dropdown === */
 .release-dropdown-wrap {
   position: relative;
   display: inline-block;
@@ -897,7 +892,6 @@ textarea {
   font-weight: 600;
 }
 
-/* === Right-Side Search & Star Rating Slider === */
 .right-controls {
   display: flex;
   flex-direction: column;
