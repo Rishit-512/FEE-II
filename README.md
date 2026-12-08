@@ -4,15 +4,15 @@ A collection of React and JavaScript applications built to practice API integrat
 
 ## Projects Included
 
-* **[Movie Explorer](./Movie-Explorer)** – Discover upcoming films by searching titles and filtering by genre and minimum ratings using dynamic API data.
-* **[Records App](./Records-App)** – Digital student examination result manager featuring full CRUD operations, sorting by Student ID, and a secure interface with logout functionality.
-* **[Login Page](./Login-Page)** – User authentication interface and form handling.
-* **[26 Nov Assignment](./26-Nov-Assignment)** – Practice exercises and mini-tasks.
+* **[Movie Explorer](./Movie-Explorer)** | [Live Demo (OneCompiler)](https://onecompiler.com/react/459n85hu6) – Discover upcoming films by searching titles and filtering by genre and minimum ratings using dynamic API data.
+* **[Records App](./Records-App)** | [Live Demo (OneCompiler)](https://onecompiler.com/react/459f2gkv5) – Digital student examination result manager featuring full CRUD operations, sorting by Student ID, and a secure interface with logout functionality.
+* **[Login Page](./Login-Page)** | [Live Demo (OneCompiler)](https://onecompiler.com/react/45aqcv37p) – User authentication interface and form handling.
+* **[26 Nov Assignment](./26-Nov-Assignment)** | [Live Demo (OneCompiler)](https://onecompiler.com/react/45abdrewt) – Practice exercises and mini-tasks.
 
 ## Tech Stack
 
 * **Frontend:** React, JavaScript (ES6+), CSS3
-* **Backend & Tools:** REST APIs, Supabase
+* **Backend & Tools:** REST APIs, Supabase, OneCompiler
 
 ## Key Concepts & Learning Notes
 
